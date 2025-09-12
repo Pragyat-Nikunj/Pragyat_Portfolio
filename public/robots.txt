@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://pragyat-portfolio.vercel.app
+
+# Sitemaps
+Sitemap: https://pragyat-portfolio.vercel.app/sitemap.xml

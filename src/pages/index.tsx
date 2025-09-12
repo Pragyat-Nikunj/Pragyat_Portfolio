@@ -56,28 +56,28 @@ export default function Home() {
           <a
             href="https://github.com/Pragyat-Nikunj"
             target="_blank"
-            className="text-gray-400 hover:text-white duration-500 text-2xl"
+            className="text-gray-400 hover:text-white duration-500 text-4xl"
           >
             <FaGithub />
           </a>
           <a
             href="https://www.instagram.com/pragyatnikunj/"
             target="_blank"
-            className="text-gray-600 hover:text-white duration-500 text-2xl"
+            className="text-gray-600 hover:text-white duration-500 text-4xl"
           >
             <PiInstagramLogo />
           </a>
           <a
             href="https://www.linkedin.com/in/pragyat-nikunj-399a95290/"
             target="_blank"
-            className="text-gray-400 hover:text-white duration-500 text-2xl"
+            className="text-gray-400 hover:text-white duration-500 text-4xl"
           >
             <FaLinkedin />
           </a>
           <a
             href="https://x.com/pragyatnikunj"
             target="_blank"
-            className="text-gray-400 hover:text-white duration-500 text-2xl"
+            className="text-gray-400 hover:text-white duration-500 text-4xl"
           >
             <FaXTwitter />
           </a>
