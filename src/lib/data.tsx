@@ -1,6 +1,6 @@
 import { FaNodeJs, FaPython, FaReact } from "react-icons/fa";
 import { IoLogoJavascript } from "react-icons/io5";
-import { SiAppwrite, SiCloudinary, SiCoursera, SiExpress, SiJupyter, SiKaggle, SiMongodb, SiNextdotjs, SiPostman, SiPrisma, SiTailwindcss, SiTypescript } from "react-icons/si";
+import { SiAppwrite, SiCloudinary, SiCoursera, SiExpress, SiJupyter, SiKaggle, SiMongodb, SiNextdotjs, SiNodedotjs, SiPostman, SiPrisma, SiSolidity, SiSupabase, SiTailwindcss, SiTypescript, SiWagmi } from "react-icons/si";
 
 export const educationTimeline = [
     {
@@ -21,6 +21,30 @@ export const educationTimeline = [
   ];
 
   export const projects = [
+    {
+      name: "CodeAtlas",
+      image: "/projects/codeatlas.PNG", 
+      description: "An AI-powered developer tool that transforms GitHub repositories into interactive knowledge maps, enabling faster understanding of complex and unfamiliar codebases.",
+      github: "https://github.com/Pragyat-Nikunj/CodeAtlas",
+      live: "https://code-atlas-frontend.vercel.app/",
+      tech: [<SiNextdotjs />, <SiTypescript />, <SiSupabase />, <SiTailwindcss />],
+    },
+    {
+      name: "LMS - Backend",
+      image: "/projects/LMS.PNG",
+      description: "A modular and secure LMS backend built with Node.js, Express, and MongoDB, supporting authentication, course management, progress tracking, and Stripe/Razorpay payments.",
+      github: "https://github.com/Pragyat-Nikunj/Learning-Management-System-backend",
+      live: null,
+      tech: [<SiNodedotjs />, <SiExpress />, <SiMongodb />],
+    },
+    {
+      name: "VoteLab",
+      image: "/projects/votelab.PNG",
+      description: "A decentralized voting platform built with Next.js, Solidity, and Wagmi, enabling secure, transparent, and tamper-proof voting through smart contracts.",
+      github: "https://github.com/Pragyat-Nikunj/Voting-Dapp",
+      live: "https://voting-dapp-iota-sandy.vercel.app/",
+      tech: [<SiNextdotjs />, <SiSolidity />, <SiWagmi />],
+    },
     {
       name: "AskForge",
       image: "/projects/askforge.PNG", 
